@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no">
+    <title>CesiumJS First Person Control Example</title>
+
+    <!--<script type="module" src="https://cesium.com/downloads/cesiumjs/releases/1.14.0/Build/Cesium/Cesium.js"></script>
+    <script type="module">
+import cesium from 'https://cdn.jsdelivr.net/npm/cesium@1.136.0/+esm'
+</script> 
+<link href="https://cesium.com/downloads/cesiumjs/releases/1.14.0/Build/Cesium/Widgets/widgets.css" rel="stylesheet">
+-->
+    
+    
+    <style>
+        /* Essential style for Cesium viewer */
+        #cesiumContainer {
+            width: 100%;
+            height: 100vh;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: black;
+        }
+    </style>
+</head>
+<body>
+    <div id="cesiumContainer"></div>
+
+    <script type="module">
+        // Set the Cesium Ion access token here if not already set globally
+        // NOTE: You must replace 'YOUR_ION_ACCESS_TOKEN_HERE' with your actual token
+       //  Cesium.Ion.defaultAccessToken = 'YOUR_ION_ACCESS_TOKEN_HERE';
+
+        import('./index.js');
+    </script>
+    
+    </body>
+</html>
